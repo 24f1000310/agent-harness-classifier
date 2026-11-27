@@ -3,16 +3,5 @@
     "api/classify.js": {
       "maxDuration": 10
     }
-  },
-  "headers": [
-    {
-      "source": "/api/classify",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/json"
-        }
-      ]
-    }
-  ]
+  }
 }
