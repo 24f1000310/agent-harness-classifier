@@ -10,18 +10,9 @@ A dependency-free Vercel serverless endpoint for the hypothetical
 Send the assignment JSON envelope containing `profile`, `batchId`, `policy`,
 and `cases`.
 
-## Example
-
-```bash
-curl -X POST [https://your-project.vercel.app/api/classify](https://your-project.vercel.app/api/classify) \
-  -H "Content-Type: application/json" \
-  -d @request.json
-```
-
 ## Deploy
 
-1. Create a GitHub repository.
-2. Upload these files.
-3. Import the repository into Vercel.
-4. Deploy with the default settings.
-5. Use the deployed URL ending in `/api/classify` for Check and Save.
+1. Push these files to GitHub.
+2. Import the repository into Vercel.
+3. Deploy using the default settings.
+4. Use the deployed URL ending in `/api/classify` for Check and Save.
